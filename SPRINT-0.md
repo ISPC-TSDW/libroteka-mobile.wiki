@@ -10,6 +10,10 @@ Reorganización del grupo, definición de proyecto a iniciar en base al realizad
 * Se procedio a crear la Organización ISPC_TSWD para guardar los repositorios de la web y mobile, segun requerimientos del Sprint 0.
 * Se creo el Teams Libroteams para una mejor administracion de permisos.
 
+# Daily 20/8:
+* Debate por las posibles Historias de Usuario (ISSUES). 
+* Comienzo del Formulario IEEE830. 
+
 
 # Review Sprint 0
 
