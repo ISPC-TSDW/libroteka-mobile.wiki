@@ -14,6 +14,10 @@ Reorganización del grupo, definición de proyecto a iniciar en base al realizad
 * Debate por las posibles Historias de Usuario (ISSUES). 
 * Comienzo del Formulario IEEE830. 
 
+# Daily 22/8:
+* Debate realización Mockup, funcionalidades, estilos.
+* Visualización del formulario IEEE830
+
 
 # Review Sprint 0
 
