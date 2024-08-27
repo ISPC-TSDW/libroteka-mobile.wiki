@@ -18,6 +18,9 @@ Reorganización del grupo, definición de proyecto a iniciar en base al realizad
 * Debate realización Mockup, funcionalidades, estilos.
 * Visualización del formulario IEEE830
 
+# Daily 25/8:
+* Se cargaron las tareas (task) en el tablero del proyecto.
+ 
 
 # Review Sprint 0
 
