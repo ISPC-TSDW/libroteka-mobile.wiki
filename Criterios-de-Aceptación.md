@@ -1,1 +1,1 @@
-Para acceder a los criterios de aceptación presione aqui (linkeas) 
+Para acceder a los criterios de aceptación presione [aqui](https://docs.google.com/spreadsheets/d/1Ek99tYoibZMLKyZhNBWD7Nqc_ZLrAqDHJKAJ3VcsMk0/edit?gid=0#gid=0)
