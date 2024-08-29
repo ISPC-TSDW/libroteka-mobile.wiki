@@ -1,0 +1,1 @@
+Para acceder a los criterios de aceptación presione aqui (linkeas) 
