@@ -27,4 +27,6 @@ Reorganización del grupo, definición de proyecto a iniciar en base al realizad
  
 
 # Review Sprint 0
-[Sprint Review](https://ideaboardz.com/for/Librotekka%20Sprint%20Review%20Sprint%200%20/5367114)
+
+#Retro Sprint 0
+[Sprint Retro](https://ideaboardz.com/for/Sprint%20Retro%20Librotekka/5367119)
