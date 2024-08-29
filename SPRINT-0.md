@@ -21,12 +21,12 @@ Reorganización del grupo, definición de proyecto a iniciar en base al realizad
 # Daily 25/8:
 * Se cargaron las tareas (task) en el tablero del proyecto.
 
-#Daily 28/07 
+# Daily 28/07 
 * Se mostraron avances y se hicieron correcciones.
 * Se refinaron historias que estaban en la web para aplicarlas en la app.
  
 
 # Review Sprint 0
 
-#Retro Sprint 0
+# Retro Sprint 0
 [Sprint Retro](https://ideaboardz.com/for/Sprint%20Retro%20Librotekka/5367119)
