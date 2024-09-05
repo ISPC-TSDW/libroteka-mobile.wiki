@@ -1,7 +1,7 @@
 # Como crear las ramas features:
 * Primero nos fijaremos en que rama estamos posicionados con el comando **git branch**.
 * Segundo, si no estamos posicionados en la rama develop con el comando **git checkout develop** nos posicionaremos.
-* Tercero, en la rama develop usaremos el siguiente comando **git checkout -b <nombreRama-feature/asignacion>** ej: _Ger-feature/login_.
+* Tercero, en la rama develop usaremos el siguiente comando **git checkout -b _nombreRama-feature/asignacion_** ej: _Ger-feature/login_.
 * Cuarto, una vez realizado las asignaciones en rama feature realizaran el siguiente conjunto de instrucciones:
 > * git status
 > * git add .
@@ -12,8 +12,8 @@
 > * git push origin develop --> se pushea a develop
 
 * Quinto, para subir la rama feature a Github hacemos lo siguiente:
-> * git checkout <rama-feature>
-> * git push -u <rama-feature>
+> * git checkout _rama-feature_
+> * git push -u _rama-feature_
 
 
 
