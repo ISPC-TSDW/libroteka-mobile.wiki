@@ -1,4 +1,4 @@
-# Scrum Planning 
+# Scrum Planning - Cierre 18/09/2024
 Requermientos:
 Análisis y Diseño del Proyecto de software Mobile (Casos de Uso, DER, DB). App con Activities sin funcionabilidad.
 
