@@ -1,4 +1,6 @@
-# Requerimientos
+# Scrum Planning 
+Requermientos:
+Análisis y Diseño del Proyecto de software Mobile (Casos de Uso, DER, DB). App con Activities sin funcionabilidad.
 
 
 # Daily Sprint 04/09:
