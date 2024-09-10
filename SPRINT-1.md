@@ -12,6 +12,9 @@ Análisis y Diseño del Proyecto de software Mobile (Casos de Uso, DER, DB). App
 * Se debatio con la totalidad de los integrantes sobre las task a realizar en el presente Sprint. 
 * Se realizo la distribución de las tareas para que todos los integrantes tengan una contribución equitativa.
 
+#[Plan de pruebas](https://docs.google.com/document/d/1AH67M1he2mpkZ4_NcNNoARFdT2rXpKeZ/edit) 
+
+#[Como reportar defectos] (https://github.com/ISPC-TSDW/Libroteka.app/issues/33)
 
 # [Testing](https://docs.google.com/spreadsheets/d/1yLYi0WqckA1AgS3cJDbqUtOSGsD5X6rDyr8RaALz4aI/edit?gid=1181254886#gid=1181254886)
 
