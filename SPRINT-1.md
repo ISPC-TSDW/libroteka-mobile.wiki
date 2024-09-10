@@ -13,7 +13,7 @@ Análisis y Diseño del Proyecto de software Mobile (Casos de Uso, DER, DB). App
 * Se realizo la distribución de las tareas para que todos los integrantes tengan una contribución equitativa.
 
 
-# Testing
+# [Testing](https://docs.google.com/spreadsheets/d/1yLYi0WqckA1AgS3cJDbqUtOSGsD5X6rDyr8RaALz4aI/edit?gid=1181254886#gid=1181254886)
 
 # Review Sprint
 
