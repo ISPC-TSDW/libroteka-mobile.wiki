@@ -13,7 +13,9 @@ Análisis y Diseño del Proyecto de software Mobile (Casos de Uso, DER, DB). App
 * Se realizo la distribución de las tareas para que todos los integrantes tengan una contribución equitativa.
 
 
+# Testing
 
 # Review Sprint
 
 # Retro Sprint
+
