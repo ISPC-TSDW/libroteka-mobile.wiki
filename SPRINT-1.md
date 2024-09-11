@@ -16,7 +16,7 @@ Análisis y Diseño del Proyecto de software Mobile (Casos de Uso, DER, DB). App
 
 # [Como reportar defectos](https://github.com/ISPC-TSDW/Libroteka.app/issues/33)
 
-# [Testing](https://docs.google.com/spreadsheets/d/1yLYi0WqckA1AgS3cJDbqUtOSGsD5X6rDyr8RaALz4aI/edit?gid=1181254886#gid=1181254886)
+# [Test Cases](https://docs.google.com/spreadsheets/d/1yLYi0WqckA1AgS3cJDbqUtOSGsD5X6rDyr8RaALz4aI/edit?gid=1181254886#gid=1181254886)
 
 # Review Sprint
 
