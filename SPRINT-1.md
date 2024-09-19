@@ -16,6 +16,10 @@ Análisis y Diseño del Proyecto de software Mobile (Casos de Uso, DER, DB). App
 * Se debatio como realizar los planes de prueba, reportar defectos, test cases. 
 * Se designo nuevas tareas a los integrantes. 
 
+# Daily Sprint 18/09:
+* Se realizo un repaso de las activitys y los requerimientos a presentar en el sprint actual.
+* Se realizo una retrospectiva de las actividades individuales y grupales
+
 # [Plan de pruebas](https://docs.google.com/document/d/1AH67M1he2mpkZ4_NcNNoARFdT2rXpKeZ/edit) 
 
 # [Como reportar defectos](https://github.com/ISPC-TSDW/Libroteka.app/issues/33)
