@@ -1,1 +1,1 @@
-Para acceder a los Test Case presione [aqui](https://docs.google.com/spreadsheets/d/1yLYi0WqckA1AgS3cJDbqUtOSGsD5X6rDyr8RaALz4aI/edit?gid=1952872407#gid=1952872407)
+Para acceder a los Test Cases presione [aqui](https://docs.google.com/spreadsheets/d/1yLYi0WqckA1AgS3cJDbqUtOSGsD5X6rDyr8RaALz4aI/edit?gid=1952872407#gid=1952872407)
