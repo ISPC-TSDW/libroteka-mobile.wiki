@@ -31,3 +31,6 @@ Análisis y Diseño del Proyecto de software Mobile (Casos de Uso, DER, DB). App
 # Retro Sprint 
 *  Haga click [aqui](https://ideaboardz.com/for/Sprint%20Retro%20Librotekka/5367119)
 
+# Video de maquetado de UI inicial
+[Screen Recording 2024-09-19 at 12.02.18 AM.zip](https://github.com/user-attachments/files/17053080/Screen.Recording.2024-09-19.at.12.02.18.AM.zip)
+
