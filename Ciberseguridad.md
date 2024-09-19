@@ -1,1 +1,1 @@
-Para acceder al Plan de Seguridad presione [aqui](https://docs.google.com/document/d/1_t8CiVoMn08aC5iwNPxUQ38LhPrOdFFH-4ZL2U_43M4/edit#heading=h.3qqrm0t8pa6i)
+Para acceder al Plan de Seguridad presione [aqui](https://docs.google.com/spreadsheets/d/1yLYi0WqckA1AgS3cJDbqUtOSGsD5X6rDyr8RaALz4aI/edit?gid=1952872407#gid=1952872407)
