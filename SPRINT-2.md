@@ -2,7 +2,7 @@
 * Descripcion de las tareas
 * Conexion de Back con la aplicacion
 
-# Daily Backend Sprint 03/10: (Jo
+# Daily Backend Sprint 03/10: 
 1. Se revisa y resuelve inconveniente de deploy base de datos + backend
 2. Se revisan tareas necesarias para poder avanzar con el desarrollo: 
 3. Buscar proveedor que nos deje levantar Docker compose (backend+ base de datos)
