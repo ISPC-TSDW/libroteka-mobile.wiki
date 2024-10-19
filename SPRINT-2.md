@@ -25,16 +25,16 @@
 1. Se cordina para la realizacion del catalogo de productos y sus funcionalidades
 2. Se soluciona un bug de la activity de catalogo de productos 
 
-# _Daily Backend Sprint 14/10: _
+# _Daily Backend Sprint 14/10:_
 1.  Se revisa el repositorio backend
 2.  Se propone sumarlo al repositorio de la app android
 
-# _Daily Backend Sprint 15/10: _
+# _Daily Backend Sprint 15/10:_
 1. Se revisa deployment ("Railway" y "Koyeb)
 2. Se revisa y alinean los conocimientos con respecto a la configuración necesaria
 3. Se buildea backend como entorno productivo (wsgi)
 
-# _Daily Backend Sprint 16/10: _
+# _Daily Backend Sprint 16/10:_
 1. Se revisan los modelo relacional, tablas y models.py
 2. Se revisa conexión con backend (Retrofit, interfaces y métodos)
 3. Se revisa sqlit3 para crear un script mysql (para insertar datos necesarios)
