@@ -13,16 +13,16 @@
 
 # _Daily Frontend Sprint 04/10:_
 1. Se debate la utilización de PopUp para la visualización de los datos de los productos (libros)
-2. Se mejora la visualizacion de la app
+2. Se mejora la visualización de la app
 3. Se trabaja sobre las funcionalidades de las activitys (java)
 
 # _Daily Frontend Sprint 06/10:_
 1. Se busca mejorar el carrusel de productos destacados
-2. Se busca mejorar la visualizacion del perfil del usuario
-3. Se analiza la mejor manera para visualizar la galeria de productos de home
+2. Se busca mejorar la visualización del perfil del usuario
+3. Se analiza la mejor manera para visualizar la galería de productos de home
 
 # _Daily Frontend Sprint 08/10:_
-1. Se cordina para la realizacion del catalogo de productos y sus funcionalidades
+1. Se coordina para la realización del catalogo de productos y sus funcionalidades
 2. Se soluciona un bug de la activity de catalogo de productos 
 
 # _Daily Backend Sprint 14/10:_
@@ -38,3 +38,18 @@
 1. Se revisan los modelo relacional, tablas y models.py
 2. Se revisa conexión con backend (Retrofit, interfaces y métodos)
 3. Se revisa sqlit3 para crear un script mysql (para insertar datos necesarios)
+
+# _Daily Frontend Sprint 18/10:_
+1. Se agrega activity de Preguntas Frecuentes.
+2. Se agrega botón FAQ y estilos en activity contacto.
+3. Se implementan validaciones en formulario de Login, Registro, Contacto y Editar Perfil.
+
+# _Daily Ciberseguridad Sprint 19/10:_
+1. Continuamos con la implementación de autenticación con JWT.
+2. Se prueban distintas maneras de implementarlo.
+
+
+
+
+
+
