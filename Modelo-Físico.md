@@ -29,6 +29,19 @@
 
 ![image](https://github.com/user-attachments/assets/c2d5b423-24c2-43e8-b734-273136edfadd)
 
+# Tabla UserOrders
+
+![image](https://github.com/user-attachments/assets/fd9cb5d1-a453-4538-8f02-db7446cfca95)
+
+# Tabla favorito
+
+![image](https://github.com/user-attachments/assets/42fdd243-2ddf-4408-8a11-c236d57e541c)
+
+# Tabla rating
+
+![image](https://github.com/user-attachments/assets/00866a7e-be34-4e1a-80fa-1e0e3609be7b)
+
+
 
 
 
