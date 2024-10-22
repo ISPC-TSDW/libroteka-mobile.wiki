@@ -16,3 +16,19 @@
 # Tabla género
 
 ![image](https://github.com/user-attachments/assets/0ff727f7-d61f-4adb-85e2-f94a73d5903c)
+
+# Tabla libro
+
+![image](https://github.com/user-attachments/assets/962564d5-060f-4614-ab26-003416a7273a)
+
+# Tabla OrderStatus
+
+![image](https://github.com/user-attachments/assets/9c2b4382-afce-44a9-b66a-a568047d0d95)
+
+# Tabla UserLibroteka
+
+![image](https://github.com/user-attachments/assets/c2d5b423-24c2-43e8-b734-273136edfadd)
+
+
+
+
