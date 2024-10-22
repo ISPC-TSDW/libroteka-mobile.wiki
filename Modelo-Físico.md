@@ -13,6 +13,6 @@
 
 ![image](https://github.com/user-attachments/assets/ddbcb1f5-7044-450f-b4b5-573d17b85efd)
 
-#Tabla género
+# Tabla género
 
 ![image](https://github.com/user-attachments/assets/0ff727f7-d61f-4adb-85e2-f94a73d5903c)
