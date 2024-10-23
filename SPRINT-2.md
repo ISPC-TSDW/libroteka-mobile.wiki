@@ -48,7 +48,9 @@
 1. Continuamos con la implementación de autenticación con JWT.
 2. Se prueban distintas maneras de implementarlo.
 
-
+# _Daily Backend Sprint 22/10:_
+1. Se requiere solucionar la conexion de Back con Front.
+2. Se realizo las cargas correspondientes en db.
 
 
 
