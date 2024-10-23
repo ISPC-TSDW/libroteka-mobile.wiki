@@ -25,7 +25,7 @@
 
 ![image](https://github.com/user-attachments/assets/9c2b4382-afce-44a9-b66a-a568047d0d95)
 
-# Tabla UserLibroteka
+# Tabla UsersLibroteka
 
 ![image](https://github.com/user-attachments/assets/c2d5b423-24c2-43e8-b734-273136edfadd)
 
