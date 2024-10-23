@@ -144,12 +144,12 @@ Ejemplo:
 
 ## Casos de Prueba Basados en Políticas de Seguridad
 1. Autenticación con JWT
-  * Título: Verificar que el sistema genera un token JWT al iniciar sesión.
-  * Descripción: El sistema debe generar un JWT válido al proporcionar credenciales correctas.
-  * Precondiciones: El usuario tiene credenciales válidas.
-  * Pasos:
+* * Título: Verificar que el sistema genera un token JWT al iniciar sesión.
+* * Descripción: El sistema debe generar un JWT válido al proporcionar credenciales correctas.
+* * Precondiciones: El usuario tiene credenciales válidas.
+* * Pasos:
 1. 1. Ingresar el nombre de usuario y contraseña.
-1. 1. Verificar que el token JWT se genere correctamente.
+1. 2. Verificar que el token JWT se genere correctamente.
 * * Resultado esperado: El sistema genera un token JWT y lo devuelve al cliente.
 * * Frecuencia: Trimestral.
 * * Responsable: Augusto Dizanzo.
@@ -159,8 +159,8 @@ Ejemplo:
 * * Descripción: El sistema debe rechazar cualquier token JWT inválido o expirado.
 * * Precondiciones: Un token JWT ha expirado o ha sido manipulado.
 * * Pasos:
-1. 1. Intentar acceder a un recurso con un token inválido.
-1. 1. Verificar que el sistema deniegue el acceso.
+2. 1. Intentar acceder a un recurso con un token inválido.
+2. 2. Verificar que el sistema deniegue el acceso.
 * * Resultado esperado: El sistema rechaza el token JWT inválido.
 * * Frecuencia: Trimestral.
 * * Responsable: Romina Haag.
@@ -170,7 +170,7 @@ Ejemplo:
 * * Descripción: Asegurarse de que, tras la revocación de un token JWT, el usuario no pueda acceder al sistema.
 * * Precondiciones: Un token ha sido revocado.
 * * Pasos:
-1. 1. Intentar acceder a un recurso con el token revocado.
+3. 1. Intentar acceder a un recurso con el token revocado.
 * * Resultado esperado: El sistema debe denegar el acceso.
 * * Frecuencia: Trimestral.
 * * Responsable: Facundo Salvatierra.
@@ -180,7 +180,7 @@ Ejemplo:
 * * Descripción: Asegurar que los usuarios con rol estándar no tengan acceso a funciones reservadas para administradores.
 * * Precondiciones: El usuario tiene rol estándar.
 * * Pasos:
-1. 1. Intentar acceder a la sección de administración.
+4. 1. Intentar acceder a la sección de administración.
 * * Resultado esperado: El acceso es denegado para usuarios estándar.
 * * Frecuencia: Trimestral.
 * * Responsable: Daiana Zabala.
@@ -190,8 +190,8 @@ Ejemplo:
 * * Descripción: Asegurar que los usuarios con rol de administrador puedan acceder a funciones de gestión, como la administración de usuarios y catálogos.
 * * Precondiciones: El usuario tiene rol de administrador.
 * * Pasos:
-1. 1. Iniciar sesión como administrador.
-1. 1. Acceder a las funciones de gestión.
+5. 1. Iniciar sesión como administrador.
+5. 2. Acceder a las funciones de gestión.
 * * Resultado esperado: El sistema permite el acceso a las funciones de administración.
 * * Frecuencia: Trimestral.
 * * Responsable: Juan Pablo Suarez.
@@ -201,9 +201,9 @@ Ejemplo:
 * * Descripción: Comprobar que el usuario no pueda acceder a la aplicación con un token JWT expirado.
 * * Precondiciones: El token JWT tiene un tiempo de expiración definido.
 * * Pasos:
-1. 1. Iniciar sesión para generar un token JWT.
-1. 1. Esperar a que el token expire.
-1. 1. Intentar acceder a la aplicación con el token expirado.
+6. 1. Iniciar sesión para generar un token JWT.
+7. 1. Esperar a que el token expire.
+8. 1. Intentar acceder a la aplicación con el token expirado.
 * * Resultado esperado: El sistema deniega el acceso debido al token expirado.
 * * Frecuencia: Trimestral.
 * * Responsable: Giuliana Gesto.
@@ -213,8 +213,8 @@ Ejemplo:
 * * Descripción: Asegurarse de que el sistema ofrece un mecanismo para refrescar el token JWT cuando esté por expirar.
 * * Precondiciones: El token JWT está cerca de expirar.
 * * Pasos:
-1. 1. Iniciar sesión para generar un token JWT.
-1. 1. Verificar que, antes de que el token expire, el sistema ofrezca la posibilidad de generar uno nuevo.
+7. 1. Iniciar sesión para generar un token JWT.
+7. 2. Verificar que, antes de que el token expire, el sistema ofrezca la posibilidad de generar uno nuevo.
 * * Resultado esperado: El sistema genera un nuevo token JWT antes de la expiración.
 * * Frecuencia: Trimestral.
 * * Responsable: Germán Cano.
@@ -224,7 +224,7 @@ Ejemplo:
 * * Descripción: Asegurar que un usuario estándar no puede obtener acceso a funciones de administrador a través de métodos maliciosos.
 * * Precondiciones: Un usuario estándar está logueado.
 * * Pasos:
-1. 1. Intentar acceder a funciones de administrador utilizando técnicas maliciosas.
+8. 1. Intentar acceder a funciones de administrador utilizando técnicas maliciosas.
 * * Resultado esperado: El acceso debe ser denegado y registrado en el sistema de auditoría.
 * * Frecuencia: Trimestral.
 * * Responsable: Valentina Tommasini.
@@ -234,7 +234,7 @@ Ejemplo:
 * * Descripción: Asegurarse de que, tras un número determinado de intentos fallidos de autenticación, la cuenta del usuario sea bloqueada temporalmente.
 * * Precondiciones: El sistema debe estar configurado para bloquear cuentas tras varios intentos fallidos.
 * * Pasos:
-1. 1. Realizar múltiples intentos fallidos de inicio de sesión.
+9. 1. Realizar múltiples intentos fallidos de inicio de sesión.
 * * Resultado esperado: El sistema bloquea temporalmente la cuenta después de varios intentos fallidos.
 * * Frecuencia: Trimestral.
 * * Responsable: Augusto Dizanzo.
@@ -244,8 +244,8 @@ Ejemplo:
 * * Descripción: Comprobar que toda la información transmitida entre el cliente y el servidor esté cifrada correctamente.
 * * Precondiciones: La comunicación entre cliente y servidor debe estar protegida por SSL/TLS.
 * * Pasos:
-1. 1. Realizar una captura de tráfico durante una sesión.
-1. 1. Verificar que los datos están cifrados.
+10. 1. Realizar una captura de tráfico durante una sesión.
+10. 2. Verificar que los datos están cifrados.
 * * Resultado esperado: Todo el tráfico de datos debe estar cifrado correctamente mediante SSL/TLS.
 * * Frecuencia: Semestral.
 * * Responsable: Augusto Dizanzo.
