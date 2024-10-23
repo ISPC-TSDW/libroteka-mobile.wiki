@@ -149,7 +149,7 @@ Ejemplo:
 * * Precondiciones: El usuario tiene credenciales válidas.
 * * Pasos:
 1. 1. Ingresar el nombre de usuario y contraseña.
-1. 1. Verificar que el token JWT se genere correctamente.
+1. 2. Verificar que el token JWT se genere correctamente.
 * * Resultado esperado: El sistema genera un token JWT y lo devuelve al cliente.
 * * Frecuencia: Trimestral.
 * * Responsable: Augusto Dizanzo.
@@ -160,7 +160,7 @@ Ejemplo:
 * * Precondiciones: Un token JWT ha expirado o ha sido manipulado.
 * * Pasos:
 2. 1. Intentar acceder a un recurso con un token inválido.
-2. 1. Verificar que el sistema deniegue el acceso.
+2. 2. Verificar que el sistema deniegue el acceso.
 * * Resultado esperado: El sistema rechaza el token JWT inválido.
 * * Frecuencia: Trimestral.
 * * Responsable: Romina Haag.
@@ -191,7 +191,7 @@ Ejemplo:
 * * Precondiciones: El usuario tiene rol de administrador.
 * * Pasos:
 5. 1. Iniciar sesión como administrador.
-5. 1. Acceder a las funciones de gestión.
+5. 2. Acceder a las funciones de gestión.
 * * Resultado esperado: El sistema permite el acceso a las funciones de administración.
 * * Frecuencia: Trimestral.
 * * Responsable: Juan Pablo Suarez.
@@ -202,8 +202,8 @@ Ejemplo:
 * * Precondiciones: El token JWT tiene un tiempo de expiración definido.
 * * Pasos:
 6. 1. Iniciar sesión para generar un token JWT.
-7. 1. Esperar a que el token expire.
-8. 1. Intentar acceder a la aplicación con el token expirado.
+6. 2. Esperar a que el token expire.
+6. 3. Intentar acceder a la aplicación con el token expirado.
 * * Resultado esperado: El sistema deniega el acceso debido al token expirado.
 * * Frecuencia: Trimestral.
 * * Responsable: Giuliana Gesto.
@@ -214,7 +214,7 @@ Ejemplo:
 * * Precondiciones: El token JWT está cerca de expirar.
 * * Pasos:
 7. 1. Iniciar sesión para generar un token JWT.
-7. 1. Verificar que, antes de que el token expire, el sistema ofrezca la posibilidad de generar uno nuevo.
+7. 2. Verificar que, antes de que el token expire, el sistema ofrezca la posibilidad de generar uno nuevo.
 * * Resultado esperado: El sistema genera un nuevo token JWT antes de la expiración.
 * * Frecuencia: Trimestral.
 * * Responsable: Germán Cano.
@@ -245,7 +245,7 @@ Ejemplo:
 * * Precondiciones: La comunicación entre cliente y servidor debe estar protegida por SSL/TLS.
 * * Pasos:
 10. 1. Realizar una captura de tráfico durante una sesión.
-10. 1. Verificar que los datos están cifrados.
+10. 2. Verificar que los datos están cifrados.
 * * Resultado esperado: Todo el tráfico de datos debe estar cifrado correctamente mediante SSL/TLS.
 * * Frecuencia: Semestral.
 * * Responsable: Augusto Dizanzo.
