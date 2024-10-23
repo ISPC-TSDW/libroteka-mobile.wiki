@@ -17,7 +17,7 @@
 
 ![image](https://github.com/user-attachments/assets/0ff727f7-d61f-4adb-85e2-f94a73d5903c)
 
-# Tabla libro
+# Tabla book
 
 ![image](https://github.com/user-attachments/assets/962564d5-060f-4614-ab26-003416a7273a)
 
