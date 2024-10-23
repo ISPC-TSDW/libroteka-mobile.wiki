@@ -144,7 +144,7 @@ Ejemplo:
 
 ## Casos de Prueba Basados en Políticas de Seguridad
 1. Autenticación con JWT
-* * Título: Verificar que el sistema genera un token JWT al iniciar sesión.
+* * * Título: Verificar que el sistema genera un token JWT al iniciar sesión.
 * * Descripción: El sistema debe generar un JWT válido al proporcionar credenciales correctas.
 * * Precondiciones: El usuario tiene credenciales válidas.
 * * Pasos:
