@@ -112,11 +112,14 @@ Finalmente, esta política garantiza una vigilancia continua del sistema para id
 
 ## Control de Acceso y Autenticación (JWT)
 
-### Elección: se eligió la autenticación basada en JWT debido a su capacidad para descentralizar la gestión de sesiones, mejorar la seguridad y facilitar la integración con la API de Libroteka. Los JWT permiten la autenticación y autorización sin necesidad de almacenar estados de usuario en el servidor, lo que reduce la complejidad y aumenta la escalabilidad del sistema.
+### Elección
+Se eligió la autenticación basada en JWT debido a su capacidad para descentralizar la gestión de sesiones, mejorar la seguridad y facilitar la integración con la API de Libroteka. Los JWT permiten la autenticación y autorización sin necesidad de almacenar estados de usuario en el servidor, lo que reduce la complejidad y aumenta la escalabilidad del sistema.
 
-### Fundamentación: el uso de JWT está alineado con las mejores prácticas de seguridad recomendadas por estándares como ISO/IEC 27001, que subrayan la importancia de controlar el acceso a la información sensible. JWT ofrece una autenticación segura basada en tokens, evitando la necesidad de sesiones en el servidor y proporcionando un acceso rápido y controlado. Además, la información sobre el rol del usuario incluida en el token permite aplicar RBAC de manera eficiente, asegurando que los usuarios accedan sólo a los recursos que les corresponden.
+### Fundamentación
+El uso de JWT está alineado con las mejores prácticas de seguridad recomendadas por estándares como ISO/IEC 27001, que subrayan la importancia de controlar el acceso a la información sensible. JWT ofrece una autenticación segura basada en tokens, evitando la necesidad de sesiones en el servidor y proporcionando un acceso rápido y controlado. Además, la información sobre el rol del usuario incluida en el token permite aplicar RBAC de manera eficiente, asegurando que los usuarios accedan sólo a los recursos que les corresponden.
 
-### Desarrollo: el flujo de autenticación con JWT se desarrolla siguiendo los siguientes pasos:
+### Desarrollo
+El flujo de autenticación con JWT se desarrolla siguiendo los siguientes pasos:
 1. El usuario proporciona sus credenciales (nombre de usuario y contraseña) en la aplicación.
 2. El servidor verifica las credenciales y, si son correctas, genera un token JWT firmado con una clave secreta.
 3. El JWT contiene información clave, como el ID del usuario y su rol.
@@ -126,11 +129,14 @@ Finalmente, esta política garantiza una vigilancia continua del sistema para id
 
 ## Autorización Según Perfiles y Permisos de Usuarios
 
-### Elección: se optó por una autorización basada en roles (RBAC) utilizando tokens JWT, que permiten controlar los accesos a las funcionalidades de la aplicación según el perfil del usuario. Los roles definidos incluyen usuarios estándar y administradores.
+### Elección
+Se optó por una autorización basada en roles (RBAC) utilizando tokens JWT, que permiten controlar los accesos a las funcionalidades de la aplicación según el perfil del usuario. Los roles definidos incluyen usuarios estándar y administradores.
 
-### Fundamentación: en una aplicación como Libroteka, es esencial que los usuarios no tengan los mismos privilegios. Los administradores necesitan acceso a funciones críticas como la gestión de catálogos y usuarios, mientras que los usuarios estándar solo deben acceder a funcionalidades como la consulta de libros y la gestión de sus reservas. RBAC con JWT facilita una implementación eficiente y segura de controles de acceso basados en roles.
+### Fundamentación
+En una aplicación como Libroteka, es esencial que los usuarios no tengan los mismos privilegios. Los administradores necesitan acceso a funciones críticas como la gestión de catálogos y usuarios, mientras que los usuarios estándar solo deben acceder a funcionalidades como la consulta de libros y la gestión de sus reservas. RBAC con JWT facilita una implementación eficiente y segura de controles de acceso basados en roles.
 
-### Desarrollo: al autenticarse un usuario, el servidor genera un JWT que incluye información sobre su rol. Este token es enviado con cada petición que hace el usuario al servidor, donde se valida para determinar si el usuario tiene los permisos necesarios para acceder al recurso solicitado.
+### Desarrollo
+Al autenticarse un usuario, el servidor genera un JWT que incluye información sobre su rol. Este token es enviado con cada petición que hace el usuario al servidor, donde se valida para determinar si el usuario tiene los permisos necesarios para acceder al recurso solicitado.
 
 Ejemplo:
 * Un usuario con rol de administrador podrá acceder a la API para gestionar libros.
@@ -149,117 +155,122 @@ Ejemplo:
 * * Responsable: Augusto Dizanzo.
 
 2. Validación de Token JWT
-Título: Verificar que el acceso no se permite con un token JWT inválido.
-Descripción: El sistema debe rechazar cualquier token JWT inválido o expirado.
-Precondiciones: Un token JWT ha expirado o ha sido manipulado.
-Pasos:
-Intentar acceder a un recurso con un token inválido.
-Verificar que el sistema deniegue el acceso.
-Resultado esperado: El sistema rechaza el token JWT inválido.
-Frecuencia: Trimestral.
-Responsable: Romina Haag.
+* * Título: Verificar que el acceso no se permite con un token JWT inválido.
+* * Descripción: El sistema debe rechazar cualquier token JWT inválido o expirado.
+* * Precondiciones: Un token JWT ha expirado o ha sido manipulado.
+* * Pasos:
+1. 1. Intentar acceder a un recurso con un token inválido.
+1. 1. Verificar que el sistema deniegue el acceso.
+* * Resultado esperado: El sistema rechaza el token JWT inválido.
+* * Frecuencia: Trimestral.
+* * Responsable: Romina Haag.
 
-Revocación de Token JWT
-Título: Verificar que un token JWT revocado no permita el acceso.
-Descripción: Asegurarse de que, tras la revocación de un token JWT, el usuario no pueda acceder al sistema.
-Precondiciones: Un token ha sido revocado.
-Pasos:
-Intentar acceder a un recurso con el token revocado.
-Resultado esperado: El sistema debe denegar el acceso.
-Frecuencia: Trimestral.
-Responsable: Facundo Salvatierra.
+3. Revocación de Token JWT
+* * Título: Verificar que un token JWT revocado no permita el acceso.
+* * Descripción: Asegurarse de que, tras la revocación de un token JWT, el usuario no pueda acceder al sistema.
+* * Precondiciones: Un token ha sido revocado.
+* * Pasos:
+1. 1. Intentar acceder a un recurso con el token revocado.
+* * Resultado esperado: El sistema debe denegar el acceso.
+* * Frecuencia: Trimestral.
+* * Responsable: Facundo Salvatierra.
 
-Control de Acceso por Rol (Usuarios Estándar)
-Título: Verificar que los usuarios estándar no puedan acceder a funcionalidades de administrador.
-Descripción: Asegurar que los usuarios con rol estándar no tengan acceso a funciones reservadas para administradores.
-Precondiciones: El usuario tiene rol estándar.
-Pasos:
-Intentar acceder a la sección de administración.
-Resultado esperado: El acceso es denegado para usuarios estándar.
-Frecuencia: Trimestral.
-Responsable: Daiana Zabala.
+4. Control de Acceso por Rol (Usuarios Estándar)
+* * Título: Verificar que los usuarios estándar no puedan acceder a funcionalidades de administrador.
+* * Descripción: Asegurar que los usuarios con rol estándar no tengan acceso a funciones reservadas para administradores.
+* * Precondiciones: El usuario tiene rol estándar.
+* * Pasos:
+1. 1. Intentar acceder a la sección de administración.
+* * Resultado esperado: El acceso es denegado para usuarios estándar.
+* * Frecuencia: Trimestral.
+* * Responsable: Daiana Zabala.
 
-Control de Acceso por Rol (Administradores)
-Título: Verificar que los administradores tengan acceso a las funcionalidades de gestión.
-Descripción: Asegurar que los usuarios con rol de administrador puedan acceder a funciones de gestión, como la administración de usuarios y catálogos.
-Precondiciones: El usuario tiene rol de administrador.
-Pasos:
-Iniciar sesión como administrador.
-Acceder a las funciones de gestión.
-Resultado esperado: El sistema permite el acceso a las funciones de administración.
-Frecuencia: Trimestral.
-Responsable: Juan Pablo Suarez.
+5. Control de Acceso por Rol (Administradores)
+* * Título: Verificar que los administradores tengan acceso a las funcionalidades de gestión.
+* * Descripción: Asegurar que los usuarios con rol de administrador puedan acceder a funciones de gestión, como la administración de usuarios y catálogos.
+* * Precondiciones: El usuario tiene rol de administrador.
+* * Pasos:
+1. 1. Iniciar sesión como administrador.
+1. 1. Acceder a las funciones de gestión.
+* * Resultado esperado: El sistema permite el acceso a las funciones de administración.
+* * Frecuencia: Trimestral.
+* * Responsable: Juan Pablo Suarez.
 
-Expiración del Token JWT
-Título: Verificar que el sistema invalida el token JWT después de su expiración.
-Descripción: Comprobar que el usuario no pueda acceder a la aplicación con un token JWT expirado.
-Precondiciones: El token JWT tiene un tiempo de expiración definido.
-Pasos:
-Iniciar sesión para generar un token JWT.
-Esperar a que el token expire.
-Intentar acceder a la aplicación con el token expirado.
-Resultado esperado: El sistema deniega el acceso debido al token expirado.
-Frecuencia: Trimestral.
-Responsable: Giuliana Gesto.
+6. Expiración del Token JWT
+* * Título: Verificar que el sistema invalida el token JWT después de su expiración.
+* * Descripción: Comprobar que el usuario no pueda acceder a la aplicación con un token JWT expirado.
+* * Precondiciones: El token JWT tiene un tiempo de expiración definido.
+* * Pasos:
+1. 1. Iniciar sesión para generar un token JWT.
+1. 1. Esperar a que el token expire.
+1. 1. Intentar acceder a la aplicación con el token expirado.
+* * Resultado esperado: El sistema deniega el acceso debido al token expirado.
+* * Frecuencia: Trimestral.
+* * Responsable: Giuliana Gesto.
 
-Refresco de Token JWT
-Título: Verificar que el sistema permite generar un nuevo token JWT antes de que el actual expire.
-Descripción: Asegurarse de que el sistema ofrece un mecanismo para refrescar el token JWT cuando esté por expirar.
-Precondiciones: El token JWT está cerca de expirar.
-Pasos:
-Iniciar sesión para generar un token JWT.
-Verificar que, antes de que el token expire, el sistema ofrezca la posibilidad de generar uno nuevo.
-Resultado esperado: El sistema genera un nuevo token JWT antes de la expiración.
-Frecuencia: Trimestral.
-Responsable: Germán Cano.
+7. Refresco de Token JWT
+* * Título: Verificar que el sistema permite generar un nuevo token JWT antes de que el actual expire.
+* * Descripción: Asegurarse de que el sistema ofrece un mecanismo para refrescar el token JWT cuando esté por expirar.
+* * Precondiciones: El token JWT está cerca de expirar.
+* * Pasos:
+1. 1. Iniciar sesión para generar un token JWT.
+1. 1. Verificar que, antes de que el token expire, el sistema ofrezca la posibilidad de generar uno nuevo.
+* * Resultado esperado: El sistema genera un nuevo token JWT antes de la expiración.
+* * Frecuencia: Trimestral.
+* * Responsable: Germán Cano.
 
-Pruebas de Escalada de Privilegios
-Título: Verificar que no haya escalada de privilegios.
-Descripción: Asegurar que un usuario estándar no puede obtener acceso a funciones de administrador a través de métodos maliciosos.
-Precondiciones: Un usuario estándar está logueado.
-Pasos:
-Intentar acceder a funciones de administrador utilizando técnicas maliciosas.
-Resultado esperado: El acceso debe ser denegado y registrado en el sistema de auditoría.
-Frecuencia: Trimestral.
-Responsable: Valentina Tommasini.
+8. Pruebas de Escalada de Privilegios
+* * Título: Verificar que no haya escalada de privilegios.
+* * Descripción: Asegurar que un usuario estándar no puede obtener acceso a funciones de administrador a través de métodos maliciosos.
+* * Precondiciones: Un usuario estándar está logueado.
+* * Pasos:
+1. 1. Intentar acceder a funciones de administrador utilizando técnicas maliciosas.
+* * Resultado esperado: El acceso debe ser denegado y registrado en el sistema de auditoría.
+* * Frecuencia: Trimestral.
+* * Responsable: Valentina Tommasini.
 
-Bloqueo tras Múltiples Intentos Fallidos
-Título: Verificar que el sistema bloquea al usuario después de múltiples intentos fallidos de autenticación.
-Descripción: Asegurarse de que, tras un número determinado de intentos fallidos de autenticación, la cuenta del usuario sea bloqueada temporalmente.
-Precondiciones: El sistema debe estar configurado para bloquear cuentas tras varios intentos fallidos.
-Pasos:
-Realizar múltiples intentos fallidos de inicio de sesión.
-Resultado esperado: El sistema bloquea temporalmente la cuenta después de varios intentos fallidos.
-Frecuencia: Trimestral.
-Responsable: Augusto Dizanzo.
+9. Bloqueo tras Múltiples Intentos Fallidos
+* * Título: Verificar que el sistema bloquea al usuario después de múltiples intentos fallidos de autenticación.
+* * Descripción: Asegurarse de que, tras un número determinado de intentos fallidos de autenticación, la cuenta del usuario sea bloqueada temporalmente.
+* * Precondiciones: El sistema debe estar configurado para bloquear cuentas tras varios intentos fallidos.
+* * Pasos:
+1. 1. Realizar múltiples intentos fallidos de inicio de sesión.
+* * Resultado esperado: El sistema bloquea temporalmente la cuenta después de varios intentos fallidos.
+* * Frecuencia: Trimestral.
+* * Responsable: Augusto Dizanzo.
 
-Verificación del Cifrado de Datos (SSL/TLS)
-Título: Verificar que los datos transmitidos estén cifrados mediante SSL/TLS.
-Descripción: Comprobar que toda la información transmitida entre el cliente y el servidor esté cifrada correctamente.
-Precondiciones: La comunicación entre cliente y servidor debe estar protegida por SSL/TLS.
-Pasos:
-Realizar una captura de tráfico durante una sesión.
-Verificar que los datos están cifrados.
-Resultado esperado: Todo el tráfico de datos debe estar cifrado correctamente mediante SSL/TLS.
-Frecuencia: Semestral.
-Responsable: Augusto Dizanzo.
+10. Verificación del Cifrado de Datos (SSL/TLS)
+* * Título: Verificar que los datos transmitidos estén cifrados mediante SSL/TLS.
+* * Descripción: Comprobar que toda la información transmitida entre el cliente y el servidor esté cifrada correctamente.
+* * Precondiciones: La comunicación entre cliente y servidor debe estar protegida por SSL/TLS.
+* * Pasos:
+1. 1. Realizar una captura de tráfico durante una sesión.
+1. 1. Verificar que los datos están cifrados.
+* * Resultado esperado: Todo el tráfico de datos debe estar cifrado correctamente mediante SSL/TLS.
+* * Frecuencia: Semestral.
+* * Responsable: Augusto Dizanzo.
 
 
 
 Teniendo en cuenta los requerimientos de usuario establecidos creemos importante fundar políticas de seguridad que le permitan a los clientes proteger su información y así también garantizar el cumplimiento normativo.
-Exigir contraseñas fuertes: Por un lado consideramos importante que los usuarios establezcan contraseñas fuertes es decir que deberíamos requerir que los usuarios creen contraseñas que cumplan con criterios de complejidad (longitud mínima, combinación de letras mayúsculas, minúsculas, números y caracteres especiales).
+
+### Exigir contraseñas fuertes
+Por un lado consideramos importante que los usuarios establezcan contraseñas fuertes es decir que deberíamos requerir que los usuarios creen contraseñas que cumplan con criterios de complejidad (longitud mínima, combinación de letras mayúsculas, minúsculas, números y caracteres especiales).
 De esta manera se aumenta la seguridad de las cuentas de usuario y reduce la probabilidad de accesos no autorizados.
 Validar identidad: Por otro lado, nos parece importante que el usuario valide su identidad para poder asegurarnos que solo el usuario legítimo pueda acceder a su cuenta. Para ello será necesario establecer un sistema de verificación por mail o mensaje, donde el usuario al registrarse automáticamente se le envía un mail con un enlace de verificación donde el interesado deberá hacer click para poder ingresar a la cuenta.
 
 Otro de los requerimientos es que el usuario pueda modificar sus datos, para ello necesitaremos podremos aplicar algunas medidas que permitan al usuario mayor seguridad a la hora de realizar esta acción
+
 Confirmación de la acción: Una vez que el usuario haya editado los campos que desea modificar al aceptar la opción deberá aparecer un cartel que le indique que está por editar los datos y si confirma la acción, este paso previo a aceptar le permitirá al usuario dar su consentimiento explícito.
 
 Solicitud de contraseña: Una vez que el usuario haya confirmado que desea editar la información de su perfil deberá confirmar su identidad ingresando su contraseña, para asegurar que es realmente el usuario legítimo el que desea realizar ese cambio. Por lo tanto una vez que el usuario ingresa la contraseña, la misma es verificada y si es correcta se actualizarán los datos automáticamente. En el caso que la contraseña se verifica y no coincide con el usuario se presenta un mensaje de error y no se actualizan los datos.
 Otro requerimiento funcional es eliminar usuarios, algunas de las medidas de seguridad para esta acción serán similares que en el caso de editar los datos. 
 
-Confirmación de la acción: Una vez que el usuario haya hecho click en eliminar cuenta deberá aparecer un mensaje de advertencia que le indique que está por eliminar la cuenta y donde le informe alguna consecuencias de esta acción como por ejemplo de la eliminación de los datos y si confirma la acción a través de un botón de “confirmar” se procederá a una nueva instancia de seguridad.
+### Confirmación de la acción
+Una vez que el usuario haya hecho click en eliminar cuenta deberá aparecer un mensaje de advertencia que le indique que está por eliminar la cuenta y donde le informe alguna consecuencias de esta acción como por ejemplo de la eliminación de los datos y si confirma la acción a través de un botón de “confirmar” se procederá a una nueva instancia de seguridad.
 
-Solicitud de contraseña: Una vez que el usuario haya confirmado que desea eliminar su perfil deberá confirmar su identidad ingresando su contraseña, para asegurar que es realmente el usuario legítimo el que desea eliminar la cuenta. Por lo tanto una vez que el usuario ingresa la contraseña se produce la eliminación de la cuenta automáticamente. En el caso que la contraseña se verifica y no coincide con el usuario se presenta un mensaje de error y no se actualizan los datos.
+### Solicitud de contraseña
+Una vez que el usuario haya confirmado que desea eliminar su perfil deberá confirmar su identidad ingresando su contraseña, para asegurar que es realmente el usuario legítimo el que desea eliminar la cuenta. Por lo tanto una vez que el usuario ingresa la contraseña se produce la eliminación de la cuenta automáticamente. En el caso que la contraseña se verifica y no coincide con el usuario se presenta un mensaje de error y no se actualizan los datos.
 
 
 # [Sprint 2 - Sistema de Gestión de Riesgos](https://docs.google.com/document/d/1qzgFeuAzB5DyfFtyHOheCbKDzm98bVHjZwpID7TLmMU/edit?tab=t.0)
