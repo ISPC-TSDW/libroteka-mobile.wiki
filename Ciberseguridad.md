@@ -97,20 +97,21 @@ Se ha optado por la autenticación utilizando JWT (JSON Web Tokens), tanto para 
 
 El uso de JWT está diseñado para prevenir ataques como phishing, robo de credenciales y ataques de fuerza bruta, asegurando que los atacantes no puedan acceder sin un token válido. La política se revisará trimestralmente, asegurando que la implementación del sistema siga siendo efectiva. Los responsables son el administrador de seguridad y el equipo de backend, quienes deben garantizar que el sistema de autenticación esté alineado con las mejores prácticas de seguridad.
 
-## Actualización de Software y Parches:
+## Actualización de Software y Parches
 Se establece que el software de la aplicación, junto con sus dependencias, debe mantenerse actualizado constantemente. Las actualizaciones automáticas, además de un plan regular de parches, protegen a la aplicación de vulnerabilidades conocidas que podrían ser explotadas por ataques como día cero, malware o inyecciones SQL. Mantener el software actualizado es fundamental para evitar que los atacantes se aprovechen de fallos ya documentados. Esta política se revisará de forma mensual para dependencias críticas y semanalmente para actualizaciones urgentes. Los responsables de la implementación de esta política son el equipo de desarrollo y el administrador del sistema, quienes aplicarán los parches de manera oportuna para garantizar la protección continua.
 
-## Cifrado de Datos:
+## Cifrado de Datos
 Esta política asegura que toda la información, tanto en tránsito como en reposo, esté cifrada utilizando AES-256, uno de los estándares más seguros actualmente. Este cifrado previene que los atacantes puedan leer la información, incluso si logran interceptar o acceder a los sistemas de almacenamiento, protegiendo de esta manera ataques como el Man-in-the-Middle (MitM) y ransomware. Además, se realizarán copias de seguridad cifradas de manera regular para proteger los datos almacenados en caso de un fallo o ataque. Esta política se revisará de forma semestral para garantizar que el cifrado se mantenga actualizado, y las copias de seguridad se realizarán semanalmente. El administrador de bases de datos y el equipo de seguridad serán los encargados de gestionar esta política y mantener la integridad de los datos.
 
-## Autorización Basada en Roles:
+## Autorización Basada en Roles
 Esta política complementa el control de acceso al restringir el uso de recursos sensibles según el rol de cada usuario. Implementar RBAC (Role-Based Access Control) a través de tokens JWT asegura que los usuarios solo accedan a las funcionalidades a las que están autorizados, previniendo escaladas de privilegios o accesos no autorizados a áreas críticas. Por ejemplo, los administradores pueden acceder a funciones críticas como la gestión de usuarios y catálogos, mientras que los usuarios estándar sólo pueden gestionar sus reservas o consultar el catálogo de libros. Esta política se revisa trimestralmente y es gestionada por el equipo de desarrollo y seguridad, quienes aseguran que los permisos se ajusten a las necesidades de los usuarios y a los principios de seguridad definidos por la ISO/IEC 27001.
 
-## Detección y Respuesta a Incidentes:
+## Detección y Respuesta a Incidentes
 Finalmente, esta política garantiza una vigilancia continua del sistema para identificar y bloquear actividades sospechosas en tiempo real. Un sistema de detección de intrusiones monitorea el tráfico de la aplicación, alertando y respondiendo automáticamente ante amenazas como ataques DDoS, intentos de acceso no autorizado o la ejecución de malware. Esta política es crucial para minimizar el impacto de posibles ataques, permitiendo una respuesta rápida antes de que los atacantes comprometan el sistema. Se llevará a cabo una revisión trimestral del sistema IDS/IPS para asegurar su efectividad, siendo el especialista en ciberseguridad el responsable de garantizar que la infraestructura de detección y respuesta esté configurada adecuadamente y funcione correctamente ante cualquier incidente.
 
 
 ## Control de Acceso y Autenticación (JWT)
+
 ### Elección: se eligió la autenticación basada en JWT debido a su capacidad para descentralizar la gestión de sesiones, mejorar la seguridad y facilitar la integración con la API de Libroteka. Los JWT permiten la autenticación y autorización sin necesidad de almacenar estados de usuario en el servidor, lo que reduce la complejidad y aumenta la escalabilidad del sistema.
 
 ### Fundamentación: el uso de JWT está alineado con las mejores prácticas de seguridad recomendadas por estándares como ISO/IEC 27001, que subrayan la importancia de controlar el acceso a la información sensible. JWT ofrece una autenticación segura basada en tokens, evitando la necesidad de sesiones en el servidor y proporcionando un acceso rápido y controlado. Además, la información sobre el rol del usuario incluida en el token permite aplicar RBAC de manera eficiente, asegurando que los usuarios accedan sólo a los recursos que les corresponden.
@@ -124,6 +125,7 @@ Finalmente, esta política garantiza una vigilancia continua del sistema para id
 6. El servidor valida el token en cada solicitud, verificando su autenticidad y si ha expirado.
 
 ## Autorización Según Perfiles y Permisos de Usuarios
+
 ### Elección: se optó por una autorización basada en roles (RBAC) utilizando tokens JWT, que permiten controlar los accesos a las funcionalidades de la aplicación según el perfil del usuario. Los roles definidos incluyen usuarios estándar y administradores.
 
 ### Fundamentación: en una aplicación como Libroteka, es esencial que los usuarios no tengan los mismos privilegios. Los administradores necesitan acceso a funciones críticas como la gestión de catálogos y usuarios, mientras que los usuarios estándar solo deben acceder a funcionalidades como la consulta de libros y la gestión de sus reservas. RBAC con JWT facilita una implementación eficiente y segura de controles de acceso basados en roles.
