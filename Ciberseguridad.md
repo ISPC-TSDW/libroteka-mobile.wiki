@@ -140,7 +140,7 @@ Al autenticarse un usuario, el servidor genera un JWT que incluye información s
 
 Ejemplo:
 * Un usuario con rol de administrador podrá acceder a la API para gestionar libros.
-* Un usuario con rol estándar sólo podrá acceder a la API para visualizar libros o gestionar sus reservas.
+* Un usuario con rol estándar sólo podrá acceder a la API para visualizar libros.
 
 ## Casos de Prueba Basados en Políticas de Seguridad
 1. Autenticación con JWT
