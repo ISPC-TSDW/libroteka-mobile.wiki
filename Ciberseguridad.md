@@ -59,16 +59,16 @@ La política de contraseñas es un componente esencial para la seguridad de nues
 El proceso de autenticación con JWT se desarrolla de la siguiente manera:
 
 1. Registro e inicio de sesión:
-El usuario ingresa sus credenciales en la pantalla de inicio de sesión o registro.
-El servidor valida las credenciales y, si son correctas, genera un token JWT firmado que contiene información sobre el usuario.
+* * El usuario ingresa sus credenciales en la pantalla de inicio de sesión o registro.
+* * El servidor valida las credenciales y, si son correctas, genera un token JWT firmado que contiene información sobre el usuario.
 2. Almacenamiento del Token:
-El token se envía al cliente y se almacena de forma segura (localStorage o Secure Storage).
+* * El token se envía al cliente y se almacena de forma segura (localStorage o Secure Storage).
 3. Acceso a recursos protegidos:
-El cliente envía el token en cada solicitud al servidor en el encabezado Authorization: Bearer [TOKEN].
+* * El cliente envía el token en cada solicitud al servidor en el encabezado Authorization: Bearer [TOKEN].
 4. Validación del Token:
-El servidor backend verifica el token JWT, asegurándose de que no haya expirado ni sido manipulado.
+* * El servidor backend verifica el token JWT, asegurándose de que no haya expirado ni sido manipulado.
 5. Renovación del Token:
-Se implementa un sistema de refresh tokens para extender la validez del token sin que el usuario tenga que volver a iniciar sesión.
+* * Se implementa un sistema de refresh tokens para extender la validez del token sin que el usuario tenga que volver a iniciar sesión.
 
 ### Ventajas de JWT
 * Gestión simplificada: JWT permite una gestión eficiente y segura de la autenticación sin la necesidad de mantener sesiones en el servidor.
