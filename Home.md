@@ -6,7 +6,7 @@ Para lograrlo, estamos diseñando una aplicación en línea que permitirá a los
 Estableceremos prioridades para garantizar que el sistema final se ajuste a las necesidades del usuario y cumpla con los estándares deseados.
 
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> Desarrolladores <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60">
+## Desarrolladores <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 
 <table align="center" style="border-collapse: collapse; width: 100%; max-width: 1200px;">
    <tbody align="center">
