@@ -1,4 +1,4 @@
-# Libroteka.app
+# Libroteka
 
 ## Introducción 📖:
 En este proyecto, el objetivo es poder fomentar y desarrollar las habilidades y la experiencia de un desarrollador web, bajo el marco de metodología ágil - Scrum y además poder trabajar como equipo en una aplicación móvil (app mobile). 
