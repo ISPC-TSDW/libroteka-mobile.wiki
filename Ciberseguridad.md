@@ -252,26 +252,5 @@ Ejemplo:
 * * Frecuencia: Trimestral.
 * * Responsable: Valentina Tommasini.
 
-9. Bloqueo tras Múltiples Intentos Fallidos
-* * Título: Verificar que el sistema bloquea al usuario después de múltiples intentos fallidos de autenticación.
-* * Descripción: Asegurarse de que, tras un número determinado de intentos fallidos de autenticación, la cuenta del usuario sea bloqueada temporalmente.
-* * Precondiciones: El sistema debe estar configurado para bloquear cuentas tras varios intentos fallidos.
-* * Pasos:
-* * * Realizar múltiples intentos fallidos de inicio de sesión.
-* * Resultado esperado: El sistema bloquea temporalmente la cuenta después de varios intentos fallidos.
-* * Frecuencia: Trimestral.
-* * Responsable: Augusto Dizanzo.
-
-10. Verificación del Cifrado de Datos (SSL/TLS)
-* * Título: Verificar que los datos transmitidos estén cifrados mediante SSL/TLS.
-* * Descripción: Comprobar que toda la información transmitida entre el cliente y el servidor esté cifrada correctamente.
-* * Precondiciones: La comunicación entre cliente y servidor debe estar protegida por SSL/TLS.
-* * Pasos:
-* * * Realizar una captura de tráfico durante una sesión.
-* * * Verificar que los datos están cifrados.
-* * Resultado esperado: Todo el tráfico de datos debe estar cifrado correctamente mediante SSL/TLS.
-* * Frecuencia: Semestral.
-* * Responsable: Augusto Dizanzo.
-
 
 [Sprint 2 - Sistema de Gestión de Riesgos](https://docs.google.com/document/d/1qzgFeuAzB5DyfFtyHOheCbKDzm98bVHjZwpID7TLmMU/edit?tab=t.0)
