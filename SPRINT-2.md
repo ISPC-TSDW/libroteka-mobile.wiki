@@ -52,6 +52,8 @@
 1. Se requiere solucionar la conexion de Back con Front.
 2. Se realizo las cargas correspondientes en db.
 
+**Retro Sprint**
+Haga click [aqui](https://ideaboardz.com/for/Valentina/5414768)
 
 
 
