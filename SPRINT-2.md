@@ -53,7 +53,7 @@
 2. Se realizo las cargas correspondientes en db.
 
 # **Retro Sprint**
-Haga click [aqui](https://ideaboardz.com/for/Valentina/5414768)
+Haga click [aqui](https://ideaboardz.com/for/Libroteka/5414808)
 
 
 
