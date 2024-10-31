@@ -1,3 +1,14 @@
+#Introducción
+Siempre es importante dentro de una empresa tener la gestión fundamental en los empleados, por lo cual gracias a ellos se puede evitar el error humano para proteger el sistema y en la información que se tiene dentro del mismo, la importancia de constar con los usuarios es mejorar el sistema.
+
+Para que ello sea factible es necesario constar con usuarios que sean responsables en el contexto de ciberseguridad en lo que se tiene que establecer filtros, pruebas y controles en la gestión y relación con los empleados, en el cual siempre se toma en cuanta la firma y la colaboración de contrato de cada usuario.
+
+Siempre es colectivo y fundamental que los usuarios consten con requisitos de seguridad que los cuales constan con un seguimiento, un orden y una implementación en cada aparato disponible, tener en cuenta los términos de las políticas, el uso correcto del correo de la corporación, el orden de la información, el tipo de aplicaciones y mejorar en el ámbito empresarial, conociendo así cuales se conozcan las altas y bajas del sistema que pueden llegar a cambiar el proceso de cada aparato.
+
+La importancia que un empleado conste con los requisitos dentro de una institución es dar información a cada uno de ellos y ofrecer capacitaciones y mejorar en el ámbito empresarial, conociendo así cuáles procesos son más importantes, en las cuales se tiene ámbitos de mejora y tener un proceso el cual se conozcan las altas y bajas del sistema que puedan llegar a cambiar el proceso de cada aparato.
+
+
+
 # Sprint 1 - Plan de Seguridad
 Para desarrollar un plan de seguridad robusto, es esencial partir de un análisis detallado de las vulnerabilidades a las que puede estar expuesta nuestra aplicación móvil y, posteriormente, implementar políticas de seguridad basadas en las mejores prácticas y normas internacionales. A continuación, describimos este plan de manera integral.
 
