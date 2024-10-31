@@ -11,6 +11,9 @@ La importancia que un empleado conste con los requisitos dentro de una instituci
 
 
 # Sprint 1 - Plan de Seguridad
+Una política de seguridad de la información y ciberseguridad es un conjunto de reglas y procedimientos que establecen cómo una organización debe proteger sus activos físicos y de tecnología de la información (TI). Su objetivo es garantizar la confidencialidad, integridad y disponibilidad de la información. 
+Las políticas de seguridad de la información y ciberseguridad son documentos que se actualizan continuamente para adaptarse a los cambios en las tecnologías, vulnerabilidades y requisitos de seguridad. 
+
 Para desarrollar un plan de seguridad robusto, es esencial partir de un análisis detallado de las vulnerabilidades a las que puede estar expuesta nuestra aplicación móvil y, posteriormente, implementar políticas de seguridad basadas en las mejores prácticas y normas internacionales. A continuación, describimos este plan de manera integral.
 
 ## 1. Identificación de Ciberataques Potenciales
