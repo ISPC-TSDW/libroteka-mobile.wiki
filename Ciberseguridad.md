@@ -1,4 +1,5 @@
-#Introducción
+# Introducción
+
 Siempre es importante dentro de una empresa tener la gestión fundamental en los empleados, por lo cual gracias a ellos se puede evitar el error humano para proteger el sistema y en la información que se tiene dentro del mismo, la importancia de constar con los usuarios es mejorar el sistema.
 
 Para que ello sea factible es necesario constar con usuarios que sean responsables en el contexto de ciberseguridad en lo que se tiene que establecer filtros, pruebas y controles en la gestión y relación con los empleados, en el cual siempre se toma en cuanta la firma y la colaboración de contrato de cada usuario.
