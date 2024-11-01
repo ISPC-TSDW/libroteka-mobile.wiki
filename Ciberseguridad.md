@@ -62,7 +62,8 @@ La política de contraseñas es un componente esencial para la seguridad de nues
 * Longitud mínima: Las contraseñas deben tener al menos 12 caracteres.
 * Composición: Deben incluir letras mayúsculas, minúsculas, números y caracteres especiales.
 * Autenticación con JWT: Requiere un token JWT válido para acceder a los recursos de la aplicación.
-* Evitar Contraseñas Predecibles: Se prohíbe el uso de contraseñas comunes o fáciles de adivinar, como "123456", "password" o variaciones similares. Se recomienda el uso de frases complejas o contraseñas generadas aleatoriamente.
+* Evitar Contraseñas Predecibles: Se prohíbe el uso de contraseñas comunes o fáciles de adivinar, como "123456", "password" o variaciones similares. Se recomienda el uso de contraseñas generadas aleatoriamente.
+* No deben anotarse las credenciales en documentos ni en cualquier otro tipo de soporte.
 * Renovación Periódica: Las contraseñas deben renovarse cada 90 días como máximo. Esta práctica minimiza el riesgo de acceso no autorizado prolongado en caso de compromiso de credenciales.
 * Bloqueo de Cuenta: Después de 5 intentos fallidos de inicio de sesión, la cuenta debe bloquearse temporalmente durante 15 minutos. Esto previene ataques de fuerza bruta y ataques de diccionario.
 * Cifrado de contraseñas: Todas las contraseñas deben almacenarse de forma cifrada usando algoritmos seguros como bcrypt, con un número de iteraciones que garantice la resistencia ante ataques de fuerza bruta.
