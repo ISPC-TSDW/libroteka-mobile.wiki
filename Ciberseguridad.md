@@ -81,11 +81,11 @@ El proceso de autenticación con JWT se desarrolla de la siguiente manera:
 2. Almacenamiento del Token:
 * * El token se envía al cliente y se almacena de forma segura (localStorage o Secure Storage).
 3. Acceso a recursos protegidos:
-* * El cliente envía el token en cada solicitud al servidor en el encabezado Authorization: Bearer [TOKEN].
+* * El cliente envía el token en cada solicitud al servidor en el encabezado Authorization: Bearer [TOKEN] para acceder a recursos protegidos.
 4. Validación del Token:
 * * El servidor backend verifica el token JWT, asegurándose de que no haya expirado ni sido manipulado.
 5. Renovación del Token:
-* * Se implementa un sistema de refresh tokens para extender la validez del token sin que el usuario tenga que volver a iniciar sesión.
+* * Se implementa un sistema de refresh tokens para permitir la extensión de la validez del token de acceso sin que el usuario deba volver a iniciar sesión, mejorando la experiencia del usuario en la aplicación móvil.
 
 ### Ventajas de JWT
 * Gestión simplificada: JWT permite una gestión eficiente y segura de la autenticación sin la necesidad de mantener sesiones en el servidor.
