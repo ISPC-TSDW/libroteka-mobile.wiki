@@ -178,6 +178,51 @@ En una aplicación como Libroteka, es esencial que los usuarios no tengan los mi
 ### Desarrollo
 Al autenticarse un usuario, el servidor genera un JWT que incluye información sobre su rol. Este token es enviado con cada petición que hace el usuario al servidor, donde se valida para determinar si el usuario tiene los permisos necesarios para acceder al recurso solicitado.
 
+### Desafíos Enfrentados y Soluciones Implementadas
+
+ Gestión de Vencimiento de Tokens:
+
+  * Desafío : Los tokens tienen una vida útil limitada, lo que puede llevar a una experiencia interrumpida si el usuario debe autenticarse repetidamente.
+  
+  * Solución : Se implementó un sistema de rotación de tokens de actualización con el ajuste **ROTATE_REFRESH_TOKENS**, permitiendo renovar el token de acceso de forma segura cuando el token de acceso expire. Además, **BLACKLIST_AFTER_ROTATION** asegura que los tokens antiguos se invalidan una vez rotados, previniendo así el uso indebido de tokens vencidos.
+
+ Manejo Seguro del Token en Android (Retrofit):
+
+  * Desafío : En una aplicación móvil, el almacenamiento seguro y el manejo de tokens de acceso y actualización en Retrofit presentan dificultades para mantener el flujo de autenticación continuo y seguro.
+
+  * Solución : Se configuraron clases para administrar y almacenar los tokens de manera centralizada, utilizando estrategias de verificación y manejo de tokens caducados mediante el interceptor de tokens de Retrofit. Además, se implementaron mejoras en la lógica para que los tokens se gestionen automáticamente en el segundo plano.
+
+ Manejo de Errores en el Proceso de Autenticación:
+
+  * Desafío : Durante el desarrollo, surgieron varios problemas relacionados con el manejo de errores, tanto en la validación de credenciales como en la expiración y renovación de tokens.
+
+  * Solución : Se añadieron mensajes detallados en los callbacks de ApiManageren el cliente Android para informar al usuario en caso de fallos en el inicio de sesión, token caducado, y problemas en la conexión. Esto mejora la experiencia y guía a los usuarios si se presentan problemas.
+
+ Integración con el modelo de usuario personalizado:
+
+  * Desafío: Inicialmente, al intentar implementar **SimpleJWT** en el backend, la **API/token** seguía devolviendo el token del modelo de usuario predeterminado de **Django**, lo que impedía la autenticación mediante el modelo de usuario personalizado que se configuró para Libroteka. Además, la autenticacion personalizada era a través del campo email, pero **JWT ** exigía el username o el ID para devolver el token. Intentamos distintas configuraciones, pero el backend seguía buscando el usuario predeterminado de **Django**.
+
+  * Solución: Modificamos nuestro modelo personalizado para que heredara de **AbstractUser** para que maneje ambos usuarios en lugar de tener dos modelos de usuarios separados, al registrarse un usuario en la aplicacion Libroteca o creandolo desde la api los campos para el staff estan por defecto en **False**, permitiendo al sistema reconocer correctamente los usuarios y conservando el campo email, sin modificar demasiado la estructura de la aplicación.
+
+ Seguridad en el almacenamiento de tokens:
+
+  * Desafío: La API inicialmente devolvía los tokens directamente en las respuestas, lo que podría haber permitido el acceso no seguro a través de JavaScript en el cliente.
+
+  * Solución: Decidimos enviar los tokens como cookies seguras, asegurando que solo fueran accesibles en el backend y manteniendo así los tokens fuera del alcance de JavaScript.
+
+ Dificultades para pruebas locales en Android:
+
+  * Desafío: Android solo aceptaba conexiones HTTPS, lo que dificultaba probar la aplicación con el backend en desarrollo, dado que nuestro entorno local no utilizaba HTTPS.
+
+  * Solución: Configuramos [ngrok](https://ngrok.com/) para exponer el backend local a una URL HTTPS pública, permitiendo probar el flujo completo en la aplicación móvil.
+
+ Adaptación de infraestructura de Android para JWT y manejo de datos del usuario:
+
+  * Desafío: La integración de JWT en la aplicación Android fue compleja, ya que requería modificaciones en las clases Java, ajustes en la base de datos y en las APIs. Al principio, logramos autenticar y recibir el token, pero la información de usuario se pierde después de iniciar sesión, lo que impide el acceso al sistema.
+
+  * Solución: Implementamos una estructura más robusta para almacenar y gestionar la información del usuario en Android, de modo que los datos se persistieran correctamente tras recibir el token.
+
+
 Ejemplo:
 * Un usuario con rol de administrador podrá acceder a la API para gestionar libros.
 * Un usuario con rol estándar sólo podrá acceder a la API para visualizar libros.
@@ -271,3 +316,4 @@ Ejemplo:
 
 
 [Sprint 2 - Sistema de Gestión de Riesgos](https://docs.google.com/document/d/1qzgFeuAzB5DyfFtyHOheCbKDzm98bVHjZwpID7TLmMU/edit?tab=t.0)
+***
