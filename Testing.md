@@ -1,4 +1,4 @@
-# [Plan de pruebas](https://docs.google.com/document/d/1AH67M1he2mpkZ4_NcNNoARFdT2rXpKeZ/edit) 
+# [Plan de pruebas](https://docs.google.com/document/d/1AH67M1he2mpkZ4_NcNNoARFdT2rXpKeZ/edit?usp=sharing&ouid=111067763354264728926&rtpof=true&sd=true) 
 
 # [Como reportar defectos](https://github.com/ISPC-TSDW/Libroteka.app/issues/33)
 
