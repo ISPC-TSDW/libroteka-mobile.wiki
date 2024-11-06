@@ -3,3 +3,5 @@
 # [Como reportar defectos](https://github.com/ISPC-TSDW/Libroteka.app/issues/33)
 
 # [Test Cases](https://docs.google.com/spreadsheets/d/1yLYi0WqckA1AgS3cJDbqUtOSGsD5X6rDyr8RaALz4aI/edit?gid=1181254886#gid=1181254886)
+
+# [Evidencias TC](https://docs.google.com/document/d/19K1eER66VwJtLsJhplMW_W1xPe5oLOrZd9XbapOZaCY/edit?tab=t.0)
