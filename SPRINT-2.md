@@ -1,4 +1,4 @@
-# Scrum Planning - Cierre 23/10/2024
+# **_Scrum Planning - Cierre 23/10/2024_**
 Requermientos: Implementacion de Jwt, Conexion a data base, CRUD de usuarios y favoritos, documentaciones varias, Test Case, Testing y Ciberseguridad 
 
 
