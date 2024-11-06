@@ -1,3 +1,7 @@
+# Scrum Planning - Cierre 23/10/2024
+Requermientos: Implementacion de Jwt, Conexion a data base, CRUD de usuarios y favoritos, documentaciones varias, Test Case, Testing y Ciberseguridad 
+
+
 # _Daily Sprint 26/09:_
 1.  Descripción de las tareas
 2.  Conexión de Back con la aplicación
