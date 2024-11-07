@@ -223,6 +223,15 @@ Al autenticarse un usuario, el servidor genera un JWT que incluye información s
   * Solución: Implementamos una estructura más robusta para almacenar y gestionar la información del usuario en Android, de modo que los datos se persistieran correctamente tras recibir el token.
 
 
+Problema al subir los cambios:
+
+  * Desafío: Subir los cambios ya funcionando de simple JWT
+
+  * Problema actual: Logramos hacer que espere que llegue el token antes de llamar a la api login, estaba funcionando perfectamente, subimos los cambios y generamos la PR, antes de asignar la PR quisimos actualizar los cambios con Develop, pero al hacerlo nos piso muchos cambios que no generaban conflicto alguno, no entendiamos porque, quisimos hacer git reset --hard HEAD~4 porque habian 4 commits antes del que queriamos (donde estaban los cambios que funcionaban) y nos borro mucha implementacion. 
+  * Solución: Vamos a agregar lo que falta y volver a probar, otra cosa que vamos a hacer diferente es subir los cambios de backend que si andan a develop, y levantar la implementacion de android desde ahi, para tratar de evitar que nos pise información.
+
+
+
 Ejemplo:
 * Un usuario con rol de administrador podrá acceder a la API para gestionar libros.
 * Un usuario con rol estándar sólo podrá acceder a la API para visualizar libros.
