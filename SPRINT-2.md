@@ -57,7 +57,7 @@ Requermientos: Implementacion de Jwt, Conexion a data base, CRUD de usuarios y f
 2. Se realizo las cargas correspondientes en db.
 
 # **Retro Sprint**
-Haga click [aqui](https://ideaboardz.com/for/Libroteka/5414808)
+![retrosprint2](https://github.com/user-attachments/assets/1843e89f-16a5-4d2c-8e1a-9823216909cf)
 
 
 
