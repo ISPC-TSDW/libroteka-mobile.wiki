@@ -21,8 +21,6 @@ Análisis y Diseño del Proyecto de software Mobile (Casos de Uso, DER, DB). App
 * Se realizo una retrospectiva de las actividades individuales y grupales
 
 
-# Review Sprint
-
 # Retro Sprint 
 *  Haga click [aqui](https://ideaboardz.com/for/Sprint%20Retro%20Librotekka/5367119)
 
