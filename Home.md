@@ -153,16 +153,7 @@ En este ambiente se trabaja de manera completamente local. El backend corre en m
         </td>
         <td style="width: 25%; padding: 10px;">
           <div align="center">
-            <a href="https://www.linkedin.com/in/valentina-tommasini/" target="_blank" rel="author">
-              <img style="border-radius: 50%; border: 2px, black, solid;" width="120" src="https://media.licdn.com/dms/image/v2/C5603AQHUlXB1TUEDQQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1631065741417?e=1735171200&v=beta&t=KsP3Mp7N2Udil4k8XHlEXB95Eoemlb5JyTodariTG0M" />
-            </a>
-            <a href="https://www.linkedin.com/in/valentina-tommasini/" target="_blank" rel="author">
-              <h4 style="margin-top: 1rem;">Tommasini, Valentina</h4>
-              <h4 style="margin-top: 1rem;">Fullstack Developer</h4>
-            </a>
-            <a href="https://github.com/orgs/ISPC-TSDW/people/valetommasini" target="_blank">
-              <img src="https://img.shields.io/static/v1?style=for-the-badge&message=GitHub&color=000000&logo=GitHub&logoColor=FFFFFF&label="/>
-            </a>
+            
             <a href="https://www.linkedin.com/in/facundo-salvatierra/" target="_blank">
               <img src="https://img.shields.io/badge/linkedin%20-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/>
             </a>
